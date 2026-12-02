@@ -191,7 +191,7 @@ Common patterns include:
 | Date (YYYY-MM-DD) | `\d{4}-\d{2}-\d{2}` | ISO date format |
 | Time (HH:MM) | `\d{2}:\d{2}` | 24-hour time |
 | Hex color code | `#[0-9A-Fa-f]{6}` | e.g. `#FF000F` |
-| Postal code (Germany) | `\d{5}` | Five-digit German ZIP |
+| Five-digit code | `\d{5}` | Matches any five-digit code |
 | Whitespace-only string | `^\s*$` | Empty or whitespace |
 | Non-empty string | `^\S+` | At least one non-whitespace character |
 | Word repeated twice | `\b(\w+)\s+\1\b` | e.g. `"the the"` |
