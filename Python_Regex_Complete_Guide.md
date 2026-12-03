@@ -2,6 +2,8 @@
 
 ## 1. Introduction
 
+Firstly here is a great website for testing and learning regex: [https://regex101.com](https://regex101.com)
+
 Regular expressions (regex) are sequences of characters that define a search pattern. Python supports them with the built-in `re` module. A regex pattern is usually written as a raw string (prefixed with `r`) to avoid conflicts between Python string escapes and regex special characters.
 
 Examples:
