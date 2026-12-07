@@ -1,4 +1,4 @@
-# Python Regular Expressions (Regex) — Syntax Guide
+# Python Regular Expressions (Regex): Syntax Guide
 
 ## 1. Introduction
 
